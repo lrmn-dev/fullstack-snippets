@@ -10,6 +10,7 @@ Curated, zero-dependency, production-ready utilities for everyday Full-Stack dev
 | [`react/useLocalStorage.ts`](./react/useLocalStorage.ts) | `React` `TS` | SSR-safe persistent state hook synced across browser tabs |
 | [`nodejs/rateLimiter.ts`](./nodejs/rateLimiter.ts) | `Node.js` `TS` | Lightweight sliding-window in-memory API rate limiter |
 | [`python/retry_backoff.py`](./python/retry_backoff.py) | `Python` | Async/sync retry decorator with exponential backoff + jitter |
+| [`web/fetchWithTimeout.ts`](./web/fetchWithTimeout.ts) | `Web` `TS` | Typed `fetch` wrapper with `AbortController` timeout & `HttpError` |
 
 ## Usage
 
