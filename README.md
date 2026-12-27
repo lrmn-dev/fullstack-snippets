@@ -11,6 +11,8 @@ Curated, zero-dependency, production-ready utilities for everyday Full-Stack dev
 | [`nodejs/rateLimiter.ts`](./nodejs/rateLimiter.ts) | `Node.js` `TS` | Lightweight sliding-window in-memory API rate limiter |
 | [`python/retry_backoff.py`](./python/retry_backoff.py) | `Python` | Async/sync retry decorator with exponential backoff + jitter |
 | [`web/fetchWithTimeout.ts`](./web/fetchWithTimeout.ts) | `Web` `TS` | Typed `fetch` wrapper with `AbortController` timeout & `HttpError` |
+| [`typescript/lruCache.ts`](./typescript/lruCache.ts) | `TypeScript` | Zero-dependency O(1) LRU cache with optional per-item TTL |
+| [`react/useClickOutside.ts`](./react/useClickOutside.ts) | `React` `TS` | SSR-safe outside-click & Escape hook with multi-ref support |
 
 ## Usage
 
